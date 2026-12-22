@@ -1,0 +1,20 @@
+# Build output
+*.elf
+*.hex
+*.eep
+*.bin
+*.o
+*.a
+.pio/
+build/
+
+# Local credentials
+secrets.h
+**/secrets.h
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
