@@ -1,10 +1,10 @@
 # Arduino & ESP IoT Projects
 
-![Platform](https://img.shields.io/badge/platform-Arduino%20%7C%20ESP8266%20%7C%20ESP32-00979D) ![Projects](https://img.shields.io/badge/projects-25-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+![Platform](https://img.shields.io/badge/platform-Arduino%20%7C%20ESP8266%20%7C%20ESP32-00979D) ![Projects](https://img.shields.io/badge/projects-24-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
-A collection of 25 embedded and IoT prototypes I built while learning microcontrollers: robot cars, Blynk IoT nodes, security and access systems, health sensing, precision agriculture and a CanSat telemetry payload. Each folder is a self-contained project with its own README and Arduino sketch.
+A collection of 24 embedded and IoT prototypes I built while learning microcontrollers: robot cars, Blynk IoT nodes, security and access systems, health sensing and precision agriculture. Each folder is a self-contained project with its own README and Arduino sketch.
 
-Larger, production-grade work lives in its own repositories, for example [Ariot-gas-detector](https://github.com/prince4331/Ariot-gas-detector) (ESP-IDF firmware) and [smart-door-lock](https://github.com/prince4331/smart-door-lock) (ESP32 firmware + hardened Node.js server).
+Larger work lives in its own repositories, for example [smart-door-lock](https://github.com/prince4331/smart-door-lock) (ESP32 firmware and a Node.js server) and [cansat-nrf24-link-test](https://github.com/prince4331/cansat-nrf24-link-test) (CanSat radio link diagnostic).
 
 ## Robotics and vehicles
 
@@ -54,11 +54,10 @@ Larger, production-grade work lives in its own repositories, for example [Ariot-
 | [Soil Moisture Monitor](soil-moisture-monitor/) | Soil moisture monitoring node with local and IoT dashboard support. | ESP8266 NodeMCU, soil moisture probe, buzzer |
 | [Temperature Humidity IoT](temperature-humidity-iot/) | ESP-based temperature and humidity monitoring with remote dashboard integration. | ESP8266 NodeMCU, DHT sensor, buzzer |
 
-## Sensing, radar and aerospace
+## Sensing and radar
 
 | Project | What it does | Main hardware |
 |---|---|---|
-| [CanSat Telemetry](cansat-telemetry/) | CanSat Avionics & Telemetry prototype for real-time atmospheric sensor fusion, flight data logging, and ground station communication. | Arduino/ESP flight computer, BMP sensor, MPU-6050, CanSat structure |
 | [Radar Scanner](radar-scanner/) | Ultrasonic radar scanner with sweep control and visualization support. | Arduino Uno, HC-SR04 sensor, SG90 servo, Processing host PC |
 
 ## How to use
